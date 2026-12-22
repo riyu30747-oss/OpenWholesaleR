@@ -4,9 +4,9 @@ A MERN-stack wholesale grocery marketplace for the 15 Days Dev Challenge 2026. T
 
 ## Existing modules
 
-- Customer storefront: product catalog, categories, cart, wishlist, checkout, order history, invoices, reviews and feedback.
-- Administration: product and inventory management, customers, delivery partners, orders, coupons, banners, reports, payments and page content.
-- Delivery partner portal: assigned orders, status updates, payment collection and delivery history.
+- Customer storefront: Product catalog, categories, cart, wishlist, checkout, order history, invoices, reviews and feedback.
+- Administration: Product and inventory management, customers, delivery partners, orders, coupons, banners, reports, payments and page content.
+- Delivery partner portal: Assigned orders, status updates, payment collection and delivery history.
 - Backend: Express REST API, MongoDB/Mongoose, JWT authentication and role-based authorization.
 - Integrations: Cloudinary for media/documents; SMTP for notifications. Some workflows require these services.
 - Frontend: React, Vite, Tailwind CSS, Redux, Zustand and bilingual UI.
